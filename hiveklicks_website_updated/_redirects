@@ -1,0 +1,8 @@
+# HiveKlicks — Netlify Redirects
+# Format: /old-path  /new-path  status-code
+
+# Renamed page redirect (301 = permanent, passes SEO link juice)
+/services.html  /best-digital-marketing-services-in-muzaffarpur-bihar.html  301
+
+# Cloudflare email protection path — now gone, redirect to contact
+/cdn-cgi/*  /index.html#contact  301

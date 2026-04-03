@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /scripts/
+
+Sitemap: https://hiveklicks.com/sitemap.xml
+
+# HiveKlicks Private Limited — Digital Marketing Agency Muzaffarpur, Bihar
+# https://hiveklicks.com
